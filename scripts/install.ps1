@@ -44,7 +44,7 @@
             Write-Host "已备份至：$backup"
         }
 
-        $userFiles = 'default.custom.yaml', 'keytao.user.dict.yaml', 'keytao.extended.dict.yaml', 'keytao-dz.extended.dict.yaml'
+        $userFiles = 'default.custom.yaml', 'keytao.user.dict.yaml', 'keytao.extended.dict.yaml', 'keytao-yjl.extended.dict.yaml', 'keytao-dz.extended.dict.yaml'
         [IO.Directory]::CreateDirectory($rime) | Out-Null
         robocopy $source $rime /E /XF @userFiles /NFL /NDL /NJH /NJS /NP /R:1 /W:1
         if ($LASTEXITCODE -ge 8) { throw "安装失败（退出码 $LASTEXITCODE）。" }
