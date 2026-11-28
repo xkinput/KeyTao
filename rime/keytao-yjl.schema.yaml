@@ -189,6 +189,11 @@ translator:
   max_homographs: 7
 
 
+# 单独输入链接快捷码（ojc/ogw/orj 等）时由 oboot_translator 精确输出，避免混入整句切分
+oboot:
+  enable_links: true
+
+
 repeat_history:
   input: ;h #重复上次上屏内容
   size: 1

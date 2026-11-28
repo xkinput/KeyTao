@@ -73,9 +73,78 @@ local function read_version_text()
   return version
 end
 
+local function read_link_entries()
+  local dirs = {}
+  if rime_api and type(rime_api.get_user_data_dir) == "function" then
+    table.insert(dirs, rime_api.get_user_data_dir())
+  end
+  local root_dir = get_root_dir()
+  if root_dir then
+    table.insert(dirs, root_dir)
+  end
+  if rime_api and type(rime_api.get_shared_data_dir) == "function" then
+    table.insert(dirs, rime_api.get_shared_data_dir())
+  end
+
+  local file = nil
+  for _, dir in ipairs(dirs) do
+    if type(dir) == "string" and dir ~= "" then
+      file = io.open(dir:gsub("[/\\]+$", "") .. "/keytao.link.dict.yaml", "r")
+      if file then
+        break
+      end
+    end
+  end
+  if not file then
+    return nil
+  end
+
+  local links = {}
+  local in_body = false
+  for line in file:lines() do
+    line = line:gsub("\r$", "")
+    if not in_body then
+      if line == "..." then
+        in_body = true
+      end
+    elseif line ~= "" and line:sub(1, 1) ~= "#" then
+      local text, code, weight = line:match("^([^\t]+)\t([^\t]+)\t?(.*)$")
+      if text and code and code ~= "" then
+        local list = links[code]
+        if not list then
+          list = {}
+          links[code] = list
+        end
+        table.insert(list, { text = text, weight = tonumber(weight) or 0, order = #list + 1 })
+      end
+    end
+  end
+  file:close()
+
+  for _, list in pairs(links) do
+    table.sort(list, function(a, b)
+      if a.weight ~= b.weight then
+        return a.weight > b.weight
+      end
+      return a.order < b.order
+    end)
+  end
+  return links
+end
+
 local version = read_version_text()
 
-local function translator(input, seg)
+local function init(env)
+  env.links = nil
+  pcall(function()
+    local config = env and env.engine and env.engine.schema and env.engine.schema.config
+    if config and config:get_bool("oboot/enable_links") then
+      env.links = read_link_entries()
+    end
+  end)
+end
+
+local function translator(input, seg, env)
   if input == "o" then
     yield(Candidate("oboot", seg.start, seg._end, os.date("%H:%M:%S"), "(时间 ~ej)"))
     yield(Candidate("oboot", seg.start, seg._end, os.date("%Y年%m月%d日"), "(日期 ~rq)"))
@@ -102,6 +171,22 @@ local function translator(input, seg)
   elseif input == "obb" and version then
     yield(Candidate("oboot", seg.start, seg._end, version, ""))
   end
+
+  local links = env and env.links
+  if links and seg.start == 0 then
+    local entries = links[input]
+    if entries then
+      for _, entry in ipairs(entries) do
+        local cand = Candidate("oboot", seg.start, seg._end, entry.text, "")
+        cand.quality = 100
+        yield(cand)
+      end
+    end
+  end
 end
 
-return translator
+local function fini(env)
+  env.links = nil
+end
+
+return { init = init, func = translator, fini = fini }

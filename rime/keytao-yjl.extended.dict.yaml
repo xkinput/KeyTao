@@ -3,7 +3,8 @@
 #
 # 键道6语句流 扩展词库控制
 # 与 keytao.extended 基本一致，仅不包含链接码表(keytao.link)，
-# 避免高权重 URL 条目(ogw/ojc/orj等)在连续语句输入时干扰整句切分。
+# 避免高权重 URL 条目(ogw/ojc/orj等)在连续语句输入时干扰整句切分；
+# 单独输入 ojc/ogw/orj 等链接快捷码由 oboot_translator (oboot/enable_links: true) 提供。
 ---
 name: keytao-yjl.extended
 version: "Q1"
