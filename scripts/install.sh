@@ -57,7 +57,7 @@ main() {
     name=${entry##*/}
     case "$name" in
       *.userdb|user.yaml|installation.yaml|sync|build) continue ;;
-      default.custom.yaml|keytao.user.dict.yaml|keytao.extended.dict.yaml|keytao-dz.extended.dict.yaml)
+      default.custom.yaml|keytao.user.dict.yaml|keytao.extended.dict.yaml|keytao-yjl.extended.dict.yaml|keytao-dz.extended.dict.yaml)
         [ -e "$rime/$name" ] || cp -R "$entry" "$rime/"
         ;;
       *) cp -R "$entry" "$rime/" ;;

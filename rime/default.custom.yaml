@@ -7,6 +7,7 @@ patch:
       - 'F4'
   schema_list:
     - schema: keytao
+    - schema: keytao-yjl
     - schema: keytao-dz
     - schema: keytao-bj
   menu:

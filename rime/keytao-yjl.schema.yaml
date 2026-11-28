@@ -1,0 +1,244 @@
+# Rime schema settings
+# encoding: utf-8
+#
+# 键道6语句流：
+# - 关闭顶功自动上屏截断，支持词组与单字连续编码自动组句
+# - 兼容 Rime 八股文 / 万象语法模型（librime-octagram）：
+#   1) 在 KeyTao App 中：直接在「键道6 → … → 语法模型」选择模型即可自动生效并显示 ☯ 提示
+#   2) 在原生 Rime（鼠须管 / 小狼毫 / fcitx5-rime 等）中：将 .gram 放入用户目录，
+#      并在 keytao-yjl.custom.yaml 中添加：
+#        patch:
+#          grammar/language: wanxiang-lts-zh-hans   # 或 zh-hans-t-essay-bgw 等
+#          grammar/collocation_max_length: 6
+#          grammar/collocation_min_length: 2
+#          grammar/collocation_penalty: -14
+#          grammar/non_collocation_penalty: -6
+#          grammar/weak_collocation_penalty: -100
+#          grammar/rear_penalty: -18
+
+schema:
+  schema_id: keytao-yjl
+  name: 键道6语句流
+  version: "1.0"
+  description: |
+    键道6语句流模式：保留键道6单字、词组与630简码，移除顶功自动截断，
+    支持连续编码整句匹配与 Rime 语法模型（万象 / 八股文）。
+
+
+# Layout config
+layout:
+  algebra:
+    - derive/^[bcdefghjklmnpqrstwxyz;]([bcdefghjklmnpqrstwxyz;][avuio].*)$/`$1/
+    - derive/^([bcdefghjklmnpqrstwxyz;])[bcdefghjklmnpqrstwxyz;]([avuio].*)$/$1`$2/
+    - derive/^([bcdefghjklmnpqrstwxyz;`]{2})[avuio](.*)$/$1`$2/
+    - derive/^([bcdefghjklmnpqrstwxyz;`]{2}[avuio`]).(.*)$/$1`$2/
+    - derive/^([bcdefghjklmnpqrstwxyz;`]{2}[avuio`]{2}).(.*)$/$1`$2/
+    - derive/^([bcdefghjklmnpqrstwxyz;`]{2}[avuio`]{3}).(.*)$/$1`$2/
+    - derive/^([bcdefghjklmnpqrstwxyz;`]{2}[avuio`]{4}).(.*)$/$1`$2/
+    - derive/^([bcdefghjklmnpqrstwxyz;`]{2}[avuio`]{5}).$/$1`/
+    - derive/^[bcdefghjklmnpqrstwxyz;]{2}([avuio`]*)$/``$1/
+
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [ 中文, 西文 ]
+  - name: full_shape
+    states: [ 半角, 全角 ]
+  - name: simplification
+    reset: 0
+    states: [ 简体, 繁體 ]
+  - name: emoji_cn
+    reset: 0
+    states: [ "关表情", "开表情" ]
+  - name: danzi_mode
+    reset: 0
+  - name: sbb_hint
+    reset: 1
+    states: [ "关₆₃₀", "开₆₃₀" ]
+  - name: sbb_disable_full
+    reset: 0
+    states: [ "开₆₃₀全码", "关₆₃₀全码" ]
+  - name: topup_hint
+    reset: 0
+
+
+punctuator:
+  import_preset: symbols
+  full_shape:
+    ' ' : { commit: '　' }
+    ',' : { commit: ， }
+    '.' : { commit: 。 }
+    '<' : [ 《, 〈, «, ‹ ]
+    '>' : [ 》, 〉, », › ]
+    '?' : { commit: ？ }
+    ';' : { commit: ； }
+    ':' : { commit: ： }
+    '''' : { pair: [ '‘', '’' ] }
+    '"' : { pair: [ '“', '”' ] }
+    '\' : { commit: 、 }
+    '|' : [ '·', '｜', '§', '¦' ]
+    '`' : "｀"
+    '~' : '～'
+    '!' : { commit: ！ }
+    '@' : ＠
+    '#' : ＃
+    '%' : [ ％, '°', '℃' ]
+    '$' : [ ￥, '$', '€', '£', '¥', '¢', '¤' ]
+    '^' : { commit: …… }
+    '&' : ＆
+    '*' : [ ＊, ·, ・, ×, ※, ❂ ]
+    '(' : （
+    ')' : ）
+    '-' : '-'
+    '_' : ——
+    '+' : '+'
+    '=' : [ '=' ]
+    '[' : [ 「, 【, 〔, ［ ]
+    ']' : [ 」, 】, 〕, ］ ]
+    '{' : [ 『, 〖, ｛ ]
+    '}' : [ 』, 〗, ｝ ]
+  half_shape:
+    ',' : { commit: ， }
+    '.' : { commit: 。 }
+    '<' : [ 《, 〈, «, ‹ ]
+    '>' : [ 》, 〉, », › ]
+    '?' : { commit: ？ }
+    '/' : [ '/' ]
+    ';' : { commit: ； }
+    ':' : { commit: ： }
+    '''' : { pair: [ '‘', '’' ] }
+    '"' : { pair: [ '“', '”' ] }
+    '\' : { commit: 、 }
+    '|' : [ ·, '|', ｜, '§', '¦' ]
+    '`' : '`'
+    '~' : [ '~', ～ ]
+    '!' : { commit: ！ }
+    '@' : '@'
+    '#' : '#'
+    '%' : [ '%', ％, '°', '℃' ]
+    '$' : [ ￥, '$', '€', '£', '¥', '¢', '¤' ]
+    '^' : { commit: …… }
+    '&' : '&'
+    '*' : [ '*', ＊, ·, ・, ×, ※, ❂ ]
+    '(' : '（'
+    ')' : '）'
+    '-' : '-'
+    '_' : ——
+    '+' : '+'
+    '=' : [ '=' ]
+    '[' : [ 「, 【, 〔, ［ ]
+    ']' : [ 」, 】, 〕,  ］ ]
+    '{' : [ 『, 〖, ｛ ]
+    '}' : [ 』, 〗, ｝ ]
+
+
+engine:
+  processors:
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - lua_translator@oboot_translator
+    - lua_translator@number_translator
+    - table_translator
+    - history_translator@repeat_history
+    - table_translator@custom_phrase
+  filters:
+    - simplifier@emoji_cn
+    - simplifier@simplification
+    - uniquifier
+    - reverse_lookup_filter@danzi_lookup
+    - lua_filter@keytao_filter
+
+
+speller:
+  algebra:
+    __include: "layout/algebra"
+  auto_select: false
+  auto_select_unique_candidate: false
+  alphabet: "abcdefghijklmnopqrstuvwxyz;/=`"
+  initials: "abcdefghijklmnopqrstuvwxyz;/=`"
+  delimiter: " '"
+
+
+translator:
+  dictionary: keytao-yjl.extended
+  user_dict: keytao-yjl
+  enable_charset_filter: false
+  enable_completion: true
+  enable_encoder: true
+  enable_sentence: true
+  sentence_over_completion: true
+  enable_user_dict: true
+  encode_commit_history: true
+  max_phrase_length: 6
+  contextual_suggestions: true
+  max_homographs: 7
+
+
+repeat_history:
+  input: ;h #重复上次上屏内容
+  size: 1
+  initial_quality: 10000
+
+
+emoji_cn:
+  opencc_config: emoji.json
+  option_name: emoji_cn
+  tips: all
+
+
+simplification:
+  opencc_config: s2t.json
+  option_name: simplification
+
+
+danzi_lookup:
+  dictionary: keytao-yjl.extended
+  tags: [ danzi_lookup ]
+  overwrite_comment: true
+  comment_format:
+    - xform/^/〔/
+    - xform/$/〕/
+    - xform/ /, /
+
+
+custom_phrase:
+  dictionary: ""
+  user_dict: user_dict
+  db_class: stabledb
+  enable_sentence: false
+  initial_quality: "0"
+
+
+key_binder:
+  bindings:
+    - {accept: minus, send: Page_Up, when: has_menu}
+    - {accept: equal, send: Page_Down, when: has_menu}
+    - { when: always, accept: F6, select: .next }
+    - { when: always, accept: F7, toggle: simplification }
+    - { when: has_menu, accept: "&", toggle: emoji_cn }
+
+
+recognizer:
+  patterns:
+    punct: "^/([0-9]0?|[a-z]+)$"
+    danzi_lookup: "[a-z`]*`+[a-z`]*"
+    email: "^[a-z][-_.0-9a-z]*@.*$"
+    uppercase: "[A-Z][-_+.'0-9A-Za-z]*$"
+    pinyin: "(?<![`A-Z])`[a-z']*;?$"
+    url: "^(www[.]|https?:|ftp:|mailto:).*$"
+    jsq: "^=[^;']+$"
