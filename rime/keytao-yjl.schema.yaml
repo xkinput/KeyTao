@@ -138,6 +138,7 @@ engine:
     - ascii_composer
     - recognizer
     - key_binder
+    - lua_processor@oboot_processor
     - speller
     - punctuator
     - selector

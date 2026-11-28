@@ -149,6 +149,7 @@ local function translator(input, seg, env)
     yield(Candidate("oboot", seg.start, seg._end, os.date("%H:%M:%S"), "(时间 ~ej)"))
     yield(Candidate("oboot", seg.start, seg._end, os.date("%Y年%m月%d日"), "(日期 ~rq)"))
     yield(Candidate("oboot", seg.start, seg._end, get_weekday(), "(星期 ~xq)"))
+    yield(Candidate("oboot", seg.start, seg._end, "添加自造词", "(自造词 ~zz)"))
     if version then
       yield(Candidate("oboot", seg.start, seg._end, version, "(版本 ~bb)"))
     end
@@ -158,6 +159,8 @@ local function translator(input, seg, env)
     yield(Candidate("oboot", seg.start, seg._end, os.date("%Y年%m月%d日"), "(日期 ~q)"))
   elseif input == "ox" then
     yield(Candidate("oboot", seg.start, seg._end, get_weekday(), "(星期 ~q)"))
+  elseif input == "oz" then
+    yield(Candidate("oboot", seg.start, seg._end, "添加自造词", "(自造词 ~z)"))
   elseif input == "ob" and version then
     yield(Candidate("oboot", seg.start, seg._end, version, "(版本 ~b)"))
   elseif input == "oej" then
@@ -168,6 +171,10 @@ local function translator(input, seg, env)
     yield(Candidate("oboot", seg.start, seg._end, get_up_date(), ""))
   elseif input == "oxq" then
     yield(Candidate("oboot", seg.start, seg._end, get_weekday(), ""))
+  elseif input == "ozz" and seg.start == 0 then
+    local cand = Candidate("oboot_add_word", seg.start, seg._end, "添加自造词", "回车/空格打开加词窗口")
+    cand.quality = 100
+    yield(cand)
   elseif input == "obb" and version then
     yield(Candidate("oboot", seg.start, seg._end, version, ""))
   end

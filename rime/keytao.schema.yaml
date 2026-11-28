@@ -130,6 +130,7 @@ engine:
     - ascii_composer
     - recognizer
     - key_binder
+    - lua_processor@oboot_processor
     - lua_processor@topup_processor
     - lua_processor@smart_2
     - speller

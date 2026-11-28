@@ -49,7 +49,7 @@ local function filter(input, env)
     for cand in input:iter() do
         local text = (is_danzi or show_630) and cand.text
         local text_len = text and utf8.len(text)
-        if not is_danzi or text_len < 2 then
+        if not is_danzi or text_len < 2 or cand:get_genuine().type == "oboot_add_word" then
             local has_630 = false
             if show_630 and text_len >= 2 then
                 local short = short_code(text, env)
