@@ -41,3 +41,4 @@ echo "  OK   keytao — $bins .bin files"
 echo ""
 echo "=== 3. xnumber self-check ==="
 (cd "$REPO" && "${LUAC%/*}/lua" scripts/test_xnumber.lua)
+(cd "$REPO" && "${LUAC%/*}/lua" scripts/test_oboot_actions.lua "$TMPROOT")

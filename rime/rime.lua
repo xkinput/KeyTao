@@ -32,6 +32,7 @@ collectgarbage("setpause", 50)
 collectgarbage("setstepmul", 400)
 
 oboot_translator = require("oboot")
+oboot_processor = require("oboot_processor")
 
 
 -- keytao_filter: 单字模式 & 630 即 ss 词组提示
