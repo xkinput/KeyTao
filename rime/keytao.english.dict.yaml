@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: keytao.english
-version: "2026.11.25"
+version: "2026.11.29"
 sort: by_weight
 columns:
   - text
@@ -46,6 +46,7 @@ Gitee	gkte	100
 Good	glld	100
 Google	glle	100
 U盾	jdw	100
+减CD	jmcd	100
 U盘	jpfu	100
 USB	jsb	100
 ICU	kcj	100
@@ -91,12 +92,14 @@ NASA	nsss	100
 PC端	pcd	100
 PC机	pcjku	100
 Perfect	pert	100
+平A	pgaa	100
 Photoshop	phlp	100
 Plus	pljs	100
 PowerPoint	plkt	100
 PowerPoint	plwt	100
 PPT	ppt	100
 PY交易	pyjy	100
+主T	qjtt	100
 QQ	qq	100
 QQ号	qqh	100
 QQ拼音	qqpy	100
@@ -140,3 +143,4 @@ Word	wlrd	100
 WPS	wps	100
 X光	xgx	100
 X战警	xqju	100
+走A	zdaa	100
