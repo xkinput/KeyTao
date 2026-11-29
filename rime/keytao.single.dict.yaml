@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: keytao.single
-version: "2026.09.23"
+version: "2026.11.29"
 sort: by_weight
 columns:
   - text
@@ -1067,6 +1067,7 @@ columns:
 参	cnao	10
 参	cnaouu	10
 岑	cniaio	10
+笒	cnu	10
 藏	cp	10
 沧	cpa	10
 沧	cpaiaa	10
@@ -14675,6 +14676,7 @@ columns:
 叶	xdou	10
 叶	xdouoo	10
 吽	xdouv	10
+熰	xdouvo	10
 𬉼	xdouvu	10
 吽	xdouvv	10
 呕	xdov	10
