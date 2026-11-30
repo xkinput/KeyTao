@@ -8,7 +8,6 @@ patch:
   schema_list:
     - schema: keytao
     - schema: keytao-yjl
-    - schema: keytao-yjl-script
     - schema: keytao-dz
     - schema: keytao-bj
   menu:

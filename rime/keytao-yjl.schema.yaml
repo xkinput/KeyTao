@@ -19,10 +19,12 @@
 schema:
   schema_id: keytao-yjl
   name: 键道6语句流
-  version: "1.0"
+  version: "1.1"
   description: |
-    键道6语句流模式：保留键道6单字、词组与630简码，移除顶功自动截断，
-    支持连续编码整句匹配与 Rime 语法模型（万象 / 八股文）。
+    键道6语句流模式：键道原码与朙月双拼词句共同提供候选，保留键道6单字、词组与630简码，
+    移除顶功自动截断，支持连续编码整句匹配、Rime 语法模型（万象 / 八股文）与水杉整句重排。
+  dependencies:
+    - keytao-luna
 
 
 # Layout config
@@ -61,6 +63,8 @@ switches:
     states: [ "开₆₃₀全码", "关₆₃₀全码" ]
   - name: topup_hint
     reset: 0
+  - name: luna_simplified
+    reset: 1
 
 
 punctuator:
@@ -154,10 +158,12 @@ engine:
     - punct_translator
     - lua_translator@oboot_translator
     - lua_translator@number_translator
-    - table_translator
+    - script_translator
+    - script_translator@luna
     - history_translator@repeat_history
     - table_translator@custom_phrase
   filters:
+    - simplifier@luna_simplified
     - simplifier@emoji_cn
     - simplifier@simplification
     - uniquifier
@@ -188,6 +194,24 @@ translator:
   max_phrase_length: 6
   contextual_suggestions: true
   max_homographs: 7
+  max_sentences: 1
+  sentence_cutoff_threshold: 0.1
+
+
+luna:
+  __include: keytao-luna.schema:/translator
+  enable_completion: false
+  enable_user_dict: false
+  max_sentences:
+    __include: translator/max_sentences
+  sentence_cutoff_threshold:
+    __include: translator/sentence_cutoff_threshold
+
+
+luna_simplified:
+  option_name: luna_simplified
+  opencc_config: t2s.json
+  tips: none
 
 
 # 单独输入链接快捷码（ojc/ogw/orj 等）时由 oboot_translator 精确输出，避免混入整句切分
