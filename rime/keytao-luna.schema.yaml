@@ -1,0 +1,48 @@
+schema:
+  schema_id: keytao-luna
+  name: 键道6朙月拼写索引
+  version: "1"
+
+# Deploy this private prism with the sentence schema, leaving Luna's prism intact.
+translator:
+  dictionary: luna_pinyin
+  prism: keytao-luna
+
+speller:
+  algebra:
+    # The KeyTao layout uses X for a/e/o and E for sh.
+    - xform/^([aeo])/x$1/
+    - xform/^([jqxy])u$/$1v/
+    - xform/^sh/e/
+    # The two initial keys are interchangeable only for these finals.
+    - derive/^zh(ai|ao|e)$/f$1/
+    - xform/^zh(ai|an|ang|ao|e|ei|en|eng|u|un)$/q$1/
+    - xform/^zh/f/
+    - derive/^ch(ao|e)$/w$1/
+    - xform/^ch(ai|an|ang|ao|e|en|eng|u|un)$/j$1/
+    - xform/^ch/w/
+    # Mark the initial so each rule consumes exactly one complete final.
+    - xform/^([bcdefghjklmnpqrstwxyz])/$1:/
+    - derive/:uang$/x/
+    - xform/:(ua|iu)$/q/
+    - xform/:(ei|un)$/w/
+    - xform/:(e|eh)$/e/
+    - xform/:eng$/r/
+    - xform/:(uan|van)$/t/
+    - xform/:(ong|iong)$/y/
+    - xform/:ang$/p/
+    - xform/:(a|ia)$/s/
+    - xform/:(ou|ie)$/d/
+    - xform/:an$/f/
+    - xform/:(uai|ing)$/g/
+    - xform/:(ai|ue|ve)$/h/
+    - xform/:(u|er)$/j/
+    - xform/:i$/k/
+    - xform/:(uo|v|o)$/l/
+    - xform/:(in|ui)$/b/
+    - xform/:en$/n/
+    - xform/:(ian|uang)$/m/
+    - xform/:iang$/x/
+    - xform/:iao$/c/
+    - xform/:ao$/z/
+    - erase/.*:.*/

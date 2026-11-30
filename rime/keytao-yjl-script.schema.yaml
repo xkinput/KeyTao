@@ -1,0 +1,35 @@
+__include: keytao-yjl.schema:/
+
+schema:
+  schema_id: keytao-yjl-script
+  name: 键道6语句流·多候选
+  version: "1"
+  description: 键道原码与朙月双拼词句共同提供候选，可搭配水杉整句重排。
+  dependencies:
+    - keytao-luna
+
+__patch:
+  - engine/translators/@3: script_translator
+  - engine/translators/@after 3: script_translator@luna
+  - switches/@next: {name: luna_simplified, reset: 1}
+  - engine/filters/@before 0: simplifier@luna_simplified
+  - keytao-yjl-script.custom:/patch?
+
+translator:
+  user_dict: keytao-yjl-script
+  max_sentences: 1
+  sentence_cutoff_threshold: 0.1
+
+luna:
+  __include: keytao-luna.schema:/translator
+  enable_completion: false
+  enable_user_dict: false
+  max_sentences:
+    __include: translator/max_sentences
+  sentence_cutoff_threshold:
+    __include: translator/sentence_cutoff_threshold
+
+luna_simplified:
+  option_name: luna_simplified
+  opencc_config: t2s.json
+  tips: none
