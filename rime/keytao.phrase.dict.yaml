@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: keytao.phrase
-version: "2026.12.02"
+version: "2026.12.06"
 sort: by_weight
 columns:
   - text
@@ -5676,6 +5676,7 @@ columns:
 宝塔镇河妖	btqy	100
 不同人	btr	100
 暴跳如雷	btrl	100
+扁桃仁	btro	100
 不通人情	btrq	100
 不太容易	btry	100
 被投诉	bts	100
@@ -5806,6 +5807,7 @@ columns:
 背着	bwfe	100
 背反	bwff	100
 被摘	bwfh	100
+背债	bwfhi	100
 兵车之会	bwfhu	100
 不舞之鹤	bwfhv	100
 背负	bwfj	100
@@ -6039,6 +6041,7 @@ columns:
 博闻强识	bwqfuo	100
 悲情	bwqg	100
 被摘	bwqh	100
+背债	bwqhi	100
 保卫战	bwqi	100
 把握住	bwqii	100
 保持着	bwqiio	100
@@ -10219,6 +10222,7 @@ columns:
 碉堡	dcbz	100
 屌爆	dcbza	100
 掉包	dcbzi	100
+掉宝	dcbzio	100
 调包	dcbzo	100
 低层次	dcc	100
 调测	dcce	100
@@ -10553,6 +10557,7 @@ columns:
 跌打	dddso	100
 豆大	dddsv	100
 多得多	dddu	100
+等等党	ddduu	100
 大大的	dddv	100
 大得多	dddvu	100
 都得	dddw	100
@@ -13444,6 +13449,7 @@ columns:
 笛卡尔	dkxu	100
 迪浔	dkxw	100
 弟兄	dkxy	100
+低胸	dkxyi	100
 迪奥	dkxz	100
 都可以	dky	100
 低音	dkyb	100
@@ -14267,6 +14273,7 @@ columns:
 大冒险	dmxvi	100
 动脉血	dmxvu	100
 电讯	dmxw	100
+电箱	dmxx	100
 都没有	dmy	100
 电音	dmyb	100
 电邮	dmyd	100
@@ -16332,6 +16339,7 @@ columns:
 都喜欢	dxh	100
 大而化之	dxhf	100
 低消耗	dxhi	100
+灯下黑	dxho	100
 冬奥会	dxhu	100
 大学城	dxj	100
 第二季度	dxjd	100
@@ -18424,6 +18432,7 @@ columns:
 收载	edzha	100
 收在	edzhav	100
 受灾	edzhu	100
+史迪仔	edzi	100
 手足	edzj	100
 收租	edzja	100
 受阻	edzju	100
@@ -18607,6 +18616,7 @@ columns:
 时时刻刻	eekk	100
 说说看	eeko	100
 数数看	eekoo	100
+社康	eekp	100
 社恐	eeky	100
 射孔	eekyu	100
 杀伤力	eel	100
@@ -21333,6 +21343,7 @@ columns:
 说啥	eles	100
 说谁	elew	100
 胜利者	elf	100
+双立方	elfa	100
 神来之笔	elfb	100
 朔州	elfd	100
 说着	elfe	100
@@ -22118,6 +22129,7 @@ columns:
 申请	enqg	100
 深情	enqga	100
 神情	enqgo	100
+身轻	enqgu	100
 神阙	enqh	100
 神主	enqj	100
 神奇	enqk	100
@@ -24257,6 +24269,7 @@ columns:
 双重	exwy	100
 少安毋躁	exwz	100
 时效性	exx	100
+双线性	exxa	100
 双薪	exxb	100
 双效	exxc	100
 双鞋	exxd	100
@@ -24478,6 +24491,7 @@ columns:
 受影响	eyxuo	100
 适用性	eyxuu	100
 事业心	eyxv	100
+商业行为	eyxw	100
 实用新型	eyxx	100
 适用于	eyy	100
 收银员	eyya	100
@@ -29874,8 +29888,9 @@ columns:
 方太	fptho	100
 放图	fptj	100
 防脱	fptl	100
-方糖	fptp	100
+放糖	fptp	100
 防烫	fptpa	100
+方糖	fptpo	100
 放他	fpts	100
 防套	fptz	100
 招聘网	fpw	100
@@ -31351,6 +31366,7 @@ columns:
 转销	ftxc	100
 撰写	ftxd	100
 赚些	ftxda	100
+转写	ftxdv	100
 专案	ftxf	100
 转型	ftxg	100
 转醒	ftxgv	100
@@ -31842,6 +31858,7 @@ columns:
 房屋租赁	fwzlo	100
 肺脏	fwzp	100
 废杂	fwzs	100
+转文字	fwzv	100
 飞贼	fwzw	100
 肥皂	fwzz	100
 发行版	fxb	100
@@ -42057,6 +42074,7 @@ columns:
 糊刷	hjeq	100
 互刷	hjeqv	100
 呼声	hjer	100
+槲寄生	hjev	100
 呼哨	hjez	100
 环境法	hjf	100
 好处费	hjfa	100
@@ -47408,7 +47426,8 @@ columns:
 交替	jctk	100
 胶体	jctku	100
 脚踢	jctkuo	100
-较妥	jctl	100
+交托	jctl	100
+较妥	jctlv	100
 叫天	jctm	100
 教堂	jctp	100
 焦糖	jctpi	100
@@ -50649,6 +50668,7 @@ columns:
 出自	jjzk	100
 出资	jjzka	100
 出字	jjzkao	100
+处子	jjzku	100
 厨子	jjzkv	100
 经济总量	jjzl	100
 经济增长率	jjzla	100
@@ -54539,6 +54559,7 @@ columns:
 假婚	jshwi	100
 加号	jshz	100
 加好	jshza	100
+嘉豪	jshzv	100
 计算机	jsj	100
 加紧	jsjb	100
 加进	jsjba	100
@@ -58215,6 +58236,7 @@ columns:
 开团	khtt	100
 开通	khty	100
 苦海无边	khwb	100
+开槌	khwbv	100
 开车	khwe	100
 开完	khwf	100
 开外	khwh	100
@@ -59284,6 +59306,8 @@ columns:
 吭哧	krwk	100
 坑洼	krws	100
 可溶性	krx	100
+看人下菜	krxc	100
+看人下菜碟	krxd	100
 口若悬河	krxh	100
 扣人心弦	krxx	100
 坑凹	krxz	100
@@ -61327,6 +61351,7 @@ columns:
 乐土	letj	100
 历史条件	letjv	100
 乐天	letm	100
+老鼠台	letu	100
 炉石传说	lewe	100
 滥杀无辜	lewg	100
 历史文化	lewh	100
@@ -63486,6 +63511,7 @@ columns:
 流落他乡	lltxai	100
 兰陵王	llw	100
 流量池	llwa	100
+落槌	llwb	100
 两肋插刀	llwd	100
 绫罗绸缎	llwda	100
 驴车	llwe	100
@@ -63925,6 +63951,7 @@ columns:
 连笑	lmxc	100
 莲藕	lmxd	100
 连写	lmxdv	100
+连携	lmxdvi	100
 联俄	lmxe	100
 连按	lmxf	100
 脸形	lmxg	100
@@ -64691,6 +64718,7 @@ columns:
 冷硬	lryg	100
 冷月	lryh	100
 令人遗憾	lryhi	100
+老人与海	lryhu	100
 冷意	lryk	100
 冷遇	lryl	100
 冷雨	lrylo	100
@@ -68903,6 +68931,7 @@ columns:
 莫慌	mlhx	100
 名利场	mlj	100
 马六甲	mlja	100
+摸金	mljb	100
 魔教	mljc	100
 摩羯	mljd	100
 魔界	mljdo	100
@@ -73503,6 +73532,7 @@ columns:
 纽带	nqdh	100
 你确定	nqdi	100
 牛犊	nqdj	100
+牛肚	nqdju	100
 能者多劳	nqdl	100
 扭打	nqds	100
 牛大	nqdsu	100
@@ -75241,6 +75271,7 @@ columns:
 剖析	pdxk	100
 浦东新区	pdxq	100
 撇下	pdxs	100
+配电箱	pdxv	100
 瞥向	pdxx	100
 拍电影	pdy	100
 撇油	pdyd	100
@@ -78437,6 +78468,7 @@ columns:
 桥托	qctl	100
 瞧他	qcts	100
 侨团	qctt	100
+敲槌	qcwb	100
 千错万错	qcwc	100
 敲完	qcwf	100
 敲碗	qcwfo	100
@@ -84935,6 +84967,7 @@ columns:
 强暴	qxbz	100
 驱邪避灾	qxbza	100
 襁褓	qxbzo	100
+抢菜	qxch	100
 枪刺	qxck	100
 抢错	qxcl	100
 亲爱的	qxd	100
@@ -96902,6 +96935,7 @@ columns:
 讨贼	tzzw	100
 吃不饱	wbb	100
 歪比巴卜	wbbb	100
+槌板	wbbf	100
 炊饼	wbbg	100
 吹逼	wbbk	100
 吹遍	wbbm	100
@@ -97663,6 +97697,7 @@ columns:
 卫生条件	wetj	100
 车体	wetk	100
 车钿	wetm	100
+文生图	weto	100
 微生物	wew	100
 车车	wewe	100
 撤完	wewf	100
@@ -98209,6 +98244,8 @@ columns:
 揣着	wgfe	100
 揣琢	wgfl	100
 吃干饭	wgfo	100
+晚高峰	wgfoo	100
+午高峰	wgfu	100
 踹飞	wgfw	100
 温故知新	wgfx	100
 忘光光	wgg	100
@@ -98407,6 +98444,7 @@ columns:
 外患	whht	100
 外环	whhtu	100
 臭烘烘	whhu	100
+我很好	whhuu	100
 外皇	whhx	100
 外号	whhz	100
 外耗	whhzu	100
@@ -98794,6 +98832,7 @@ columns:
 武者	wjfev	100
 午饭	wjff	100
 无反	wjffv	100
+无债	wjfh	100
 武夫	wjfj	100
 持久之计	wjfji	100
 刎颈之交	wjfju	100
@@ -99118,6 +99157,7 @@ columns:
 无情	wjqg	100
 五清	wjqgv	100
 无缺	wjqh	100
+无债	wjqhv	100
 持久战	wjqi	100
 无助	wjqj	100
 屋主	wjqja	100
@@ -107200,6 +107240,7 @@ columns:
 雪团	xhtt	100
 血统	xhty	100
 哀痛	xhtyo	100
+学童	xhtyoo	100
 艾涛	xhtz	100
 雪桃	xhtzv	100
 小黑屋	xhw	100
@@ -122039,6 +122080,7 @@ columns:
 子供番	zgfa	100
 最高峰	zgfo	100
 曾国藩	zgfoi	100
+早高峰	zgfoo	100
 自供状	zgfu	100
 自告奋勇	zgfy	100
 最高法院	zgfyo	100
