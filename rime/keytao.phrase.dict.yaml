@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: keytao.phrase
-version: "2026.12.06"
+version: "2026.12.09"
 sort: by_weight
 columns:
   - text
@@ -5073,6 +5073,7 @@ columns:
 不情之请	bqfq	100
 版权方	bqfu	100
 不奇怪	bqg	100
+笔趣阁	bqgu	100
 不粘锅	bqgv	100
 薄情寡义	bqgy	100
 毕其功于一役	bqgyv	100
@@ -10241,6 +10242,7 @@ columns:
 掉地	dcdk	100
 掉电	dcdm	100
 调档	dcdp	100
+掉档	dcdpi	100
 吊灯	dcdr	100
 吊打	dcds	100
 掉段	dcdt	100
@@ -11948,6 +11950,7 @@ columns:
 订好	dghz	100
 定好	dghzo	100
 顶好	dghzv	100
+顶号	dghzvo	100
 胆固醇	dgj	100
 定金	dgjb	100
 盯紧	dgjbi	100
@@ -17138,6 +17141,7 @@ columns:
 盗墓	dzmj	100
 稻米	dzmk	100
 倒模	dzml	100
+刀模	dzmla	100
 刀面	dzmm	100
 道门	dzmn	100
 倒忙	dzmp	100
@@ -20012,6 +20016,7 @@ columns:
 竖立	ejlki	100
 数理	ejlko	100
 数里	ejlkoi	100
+鼠李	ejlku	100
 树立	ejlkv	100
 输理	ejlkvv	100
 数落	ejll	100
@@ -20253,6 +20258,7 @@ columns:
 熟极而流	ejxlo	100
 生产效率	ejxlu	100
 竖线	ejxm	100
+市井小民	ejxmo	100
 身家性命	ejxmu	100
 神经性	ejxo	100
 时间性	ejxoo	100
@@ -20734,6 +20740,7 @@ columns:
 施建	ekjmoa	100
 视奸	ekjmoa	101
 是件	ekjmoi	100
+嗜碱	ekjmov	100
 十件	ekjmu	100
 失检	ekjmuv	100
 事件	ekjmv	100
@@ -20994,6 +21001,7 @@ columns:
 石蕊	ekrb	100
 食肉	ekrd	100
 湿热	ekre	100
+嗜热	ekreo	100
 释然	ekrf	100
 使然	ekrfi	100
 驶入	ekrj	100
@@ -21032,6 +21040,7 @@ columns:
 誓死	ekski	100
 失算	ekst	100
 试算	eksto	100
+嗜酸	ekstov	100
 石蒜	ekstv	100
 石笋	eksw	100
 试送	eksy	100
@@ -21457,6 +21466,7 @@ columns:
 说他	elts	100
 说她	eltso	100
 生灵涂炭	eltt	100
+鼠李糖	eltu	100
 说通	elty	100
 水来土掩	eltya	100
 世另我	elw	100
@@ -22976,6 +22986,7 @@ columns:
 升顶	erdg	100
 生日蛋糕	erdgu	100
 声带	erdh	100
+圣代	erdha	100
 牲犊	erdj	100
 胜地	erdk	100
 圣地	erdka	100
@@ -34639,6 +34650,7 @@ columns:
 股份公司	gfgsu	100
 感官	gfgt	100
 敢管	gfgta	100
+丐中丐	gfgv	100
 感光	gfgx	100
 赶工	gfgy	100
 国防工业	gfgyi	100
@@ -35529,6 +35541,7 @@ columns:
 孤帆	gjff	100
 过程之中	gjffv	100
 古宅	gjfh	100
+国际服	gjfi	100
 辜负	gjfj	100
 姑父	gjfja	100
 过江之鲫	gjfjv	100
@@ -36189,6 +36202,7 @@ columns:
 过紧	gljbv	100
 国脚	gljc	100
 果胶	gljci	100
+国窖	gljcio	100
 国教	gljciu	100
 过节	gljd	100
 国界	gljdi	100
@@ -36536,6 +36550,7 @@ columns:
 伽马射线	gmex	100
 革命者	gmf	100
 光锥	gmfb	100
+光追	gmfbi	100
 广州	gmfd	100
 光轴	gmfdi	100
 感冒发烧	gmfe	100
@@ -40141,6 +40156,7 @@ columns:
 会呀	hbys	100
 会员	hbyt	100
 很必要	hbyu	100
+后鼻音	hbyuu	100
 会用	hbyy	100
 汇编语言	hbyya	100
 毫不犹豫	hbyyo	100
@@ -43641,6 +43657,7 @@ columns:
 花朵	hqdl	100
 花店	hqdm	100
 花点	hqdmi	100
+滑档	hqdp	100
 华灯	hqdr	100
 花灯	hqdri	100
 华大	hqds	100
@@ -54185,7 +54202,7 @@ columns:
 称量	jrlxu	100
 成龙	jrly	100
 程老	jrlz	100
-将人们	jrm	100
+家人们	jrm	100
 盛满	jrmf	100
 成名	jrmg	100
 澄迈	jrmh	100
@@ -54194,6 +54211,7 @@ columns:
 成魔	jrml	100
 成绵	jrmm	100
 城门	jrmn	100
+将人们	jrmo	100
 承蒙	jrmr	100
 称美	jrmw	100
 居然没有	jrmy	100
@@ -54710,6 +54728,7 @@ columns:
 假钱	jsqmi	100
 夹钳	jsqmv	100
 加震	jsqn	100
+决赛圈	jsqo	100
 家长	jsqp	100
 假球	jsqq	100
 家政	jsqr	100
@@ -59837,6 +59856,7 @@ columns:
 狂犬	kxqtu	100
 苦心人	kxr	100
 狂热	kxre	100
+苦杏仁	kxri	100
 旷日	kxrk	100
 狂人	kxrn	100
 苦行僧	kxs	100
@@ -65487,6 +65507,7 @@ columns:
 抡拳	lwqt	100
 类群	lwqw	100
 垒墙	lwqx	100
+勒肉	lwrd	100
 冷嘲热讽	lwrf	100
 沦入	lwrj	100
 雷日	lwrk	100
@@ -70407,6 +70428,7 @@ columns:
 马修	msxq	100
 马下	msxs	100
 码选	msxt	100
+妈诶	msxw	100
 马熊	msxy	100
 马殷	msyb	100
 麻油	msyd	100
@@ -73562,6 +73584,7 @@ columns:
 牛耕	nqgr	100
 牛倌	nqgt	100
 年轻化	nqh	100
+牛河	nqhe	100
 牛黄	nqhm	100
 鸟枪换炮	nqhp	100
 牛黄	nqhx	100
@@ -74031,6 +74054,7 @@ columns:
 哪位	nsw	100
 那车	nswe	100
 那晚	nswf	100
+拿完	nswfi	100
 你死我活	nswh	100
 那我	nswl	100
 拿稳	nswn	100
@@ -78271,6 +78295,7 @@ columns:
 亲谊	qbyk	100
 勤于	qbyl	100
 祛病延年	qbyn	100
+前鼻音	qbyo	100
 沁阳	qbyp	100
 亲缘	qbyt	100
 区别于	qbyv	100
@@ -80472,6 +80497,7 @@ columns:
 却仍	qhrr	100
 震撼人心	qhrx	100
 赭黄色	qhs	100
+缺色	qhse	100
 斋宿	qhsj	100
 秋后算账	qhsq	100
 斋僧	qhsr	100
@@ -91500,6 +91526,7 @@ columns:
 退点	tbdm	100
 听不到	tbdo	100
 退党	tbdp	100
+退档	tbdpa	100
 推断	tbdt	100
 腿短	tbdtu	100
 逃不掉	tbdu	100
@@ -107911,6 +107938,7 @@ columns:
 西餐	xkcf	100
 洗菜	xkch	100
 信口雌黄	xkchi	100
+惜才	xkcho	100
 系辞	xkck	100
 细锉	xkcl	100
 洗擦	xkcs	100
@@ -108712,6 +108740,7 @@ columns:
 虚张	xlqp	100
 序章	xlqpo	100
 需求	xlqq	100
+奥乐齐	xlqu	100
 按劳取酬	xlqw	100
 心理障碍	xlqx	100
 享乐主义	xlqy	100
@@ -112231,6 +112260,7 @@ columns:
 奥博	xzbl	100
 心脏病	xzbo	100
 澳北	xzbw	100
+坳背	xzbwv	100
 敖包	xzbz	100
 二字词	xzc	100
 敖仓	xzcp	100
@@ -113639,6 +113669,7 @@ columns:
 忧色	ydseo	100
 右三	ydsf	100
 约定俗成	ydsj	100
+油酥	ydsja	100
 由苏	ydsji	100
 犹似	ydsk	100
 游丝	ydska	100
@@ -117706,6 +117737,7 @@ columns:
 雨量	yllx	100
 余量	yllxi	100
 余粮	yllxio	100
+瑜亮	yllxv	100
 鱼龙	ylly	100
 裕隆	yllyo	100
 玉龙	yllyv	100
@@ -118321,6 +118353,7 @@ columns:
 羊羹	ypgr	100
 洋馆	ypgt	100
 阳关	ypgta	100
+压迫感	ypgv	100
 阳光	ypgx	100
 仰光	ypgxi	100
 杨光	ypgxv	100
@@ -118985,7 +119018,8 @@ columns:
 鸭苗	ysmc	100
 压蔓	ysmf	100
 雅名	ysmg	100
-崖墓	ysmj	100
+亚目	ysmj	100
+崖墓	ysmji	100
 哑谜	ysmk	100
 压模	ysml	100
 轧棉	ysmm	100
@@ -120030,6 +120064,7 @@ columns:
 元宵节	yxjvoi	100
 医学家	yxjvoo	100
 元凶巨恶	yxjx	100
+游戏卡	yxk	100
 有隙可乘	yxkj	100
 有案可查	yxkw	100
 也许可以	yxky	100
