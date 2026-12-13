@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: keytao.phrase
-version: "2026.12.09"
+version: "2026.12.13"
 sort: by_weight
 columns:
   - text
@@ -781,6 +781,7 @@ columns:
 博士生导师	beeeu	100
 避暑山庄	beef	100
 不失时机	beej	100
+巴氏杀菌	beeja	100
 不是什么	beem	100
 博士生	beeu	100
 不识时务	beew	100
@@ -6649,6 +6650,7 @@ columns:
 报时	bzekio	100
 保释	bzekiu	100
 暴食	bzeko	100
+包时	bzeku	100
 不择生冷	bzel	100
 报审	bzen	100
 报上	bzep	100
@@ -9368,6 +9370,7 @@ columns:
 村落	cwll	100
 存留	cwlq	100
 存量	cwlx	100
+存粮	cwlxv	100
 错误码	cwm	100
 村民	cwmb	100
 村名	cwmg	100
@@ -11572,8 +11575,8 @@ columns:
 但林	dflbi	100
 单聊	dflc	100
 单列	dfld	100
-党风廉政建设	dfle	100
-淡了	dflea	100
+淡了	dfle	100
+党风廉政建设	dflei	100
 淡蓝	dflf	100
 胆略	dflh	100
 单路	dflj	100
@@ -15417,6 +15420,7 @@ columns:
 打乱	dslt	100
 大乱	dsltv	100
 打雷	dslw	100
+打擂	dslwi	100
 大类	dslwv	100
 大量	dslx	100
 打量	dslxi	100
@@ -17215,6 +17219,7 @@ columns:
 到头	dztdv	100
 倒坍	dztf	100
 到庭	dztg	100
+倒挺	dztgi	100
 到厅	dztgv	100
 倒台	dzth	100
 低姿态	dzti	100
@@ -20403,6 +20408,7 @@ columns:
 食醋	ekcj	100
 诗词	ekck	100
 誓词	ekcki	100
+实词	ekcko	100
 十次	ekcku	100
 螫刺	ekckv	100
 失措	ekcl	100
@@ -21636,6 +21642,7 @@ columns:
 说梦话	emho	100
 神秘化	emhou	100
 双行	emhp	100
+爽滑	emhq	100
 双环	emht	100
 双簧	emhx	100
 双号	emhz	100
@@ -24129,6 +24136,7 @@ columns:
 说瞎话	exho	100
 瘦西湖	exhov	100
 双行	exhp	100
+爽滑	exhq	100
 双环	exht	100
 生小孩	exhu	100
 双簧	exhx	100
@@ -26699,12 +26707,13 @@ columns:
 摘菜	fhch	100
 复合材料	fhcl	100
 寨村	fhcw	100
-止滑垫	fhd	100
+服化道	fhd	100
 发货单	fhda	100
 摘掉	fhdc	100
 中华大地	fhdd	100
 摘得	fhde	100
 窄带	fhdh	100
+止滑垫	fhdi	100
 宅第	fhdk	100
 宅邸	fhdko	100
 债多	fhdl	100
@@ -27426,6 +27435,7 @@ columns:
 中间人	fjri	100
 妇孺	fjrj	100
 腐乳	fjrjo	100
+副乳	fjrjv	100
 赴日	fjrk	100
 扶弱	fjrl	100
 装机容量	fjrlo	100
@@ -29275,6 +29285,7 @@ columns:
 分到	fndz	100
 只能是	fne	100
 分税	fneb	100
+粪水	fnebo	100
 分水	fnebu	100
 分手	fned	100
 分社	fnee	100
@@ -33758,6 +33769,7 @@ columns:
 刽子	gbzki	100
 鬼子	gbzku	100
 贵作	gbzl	100
+跪坐	gbzlo	100
 归葬	gbzp	100
 赶不走	gbzv	100
 癸尊	gbzw	100
@@ -40861,10 +40873,10 @@ columns:
 河面	hemm	100
 火烧眉毛	hemmo	100
 阖门	hemn	100
-和马	hems	100
+荷马	hems	100
 河马	hemsa	100
-荷马	hemsi	100
 盒马	hemsia	100
+和马	hemsu	100
 和美	hemw	100
 混水摸鱼	hemy	100
 还是没有	hemyv	100
@@ -47301,6 +47313,7 @@ columns:
 铰链	jclmi	100
 脚链	jclmu	100
 交流	jclq	100
+脚冷	jclr	100
 嚼蜡	jcls	100
 谄词令色	jclso	100
 搅乱	jclt	100
@@ -62851,6 +62864,7 @@ columns:
 礼节	lkjdo	100
 历届	lkjdv	100
 立车	lkje	100
+礼车	lkjeo	100
 历经	lkjg	100
 离京	lkjgo	100
 理出	lkjj	100
@@ -63060,6 +63074,7 @@ columns:
 力锤	lkwb	100
 离愁	lkwd	100
 立车	lkwe	100
+礼车	lkweo	100
 力挽	lkwf	100
 荔湾	lkwfi	100
 例外	lkwh	100
@@ -72615,6 +72630,7 @@ columns:
 奴格	njge	100
 哪几个	njgo	100
 弩弓	njgy	100
+奴工	njgya	100
 那句话	njh	100
 那就好	njha	100
 怒吼	njhd	100
@@ -76291,6 +76307,7 @@ columns:
 贫困生	pke	100
 批售	pked	100
 劈山	pkef	100
+痞帅	pkeg	100
 皮数	pkej	100
 批示	pkek	100
 屁事	pkeka	100
@@ -78445,6 +78462,7 @@ columns:
 乔木	qcmj	100
 桥面	qcmm	100
 窍门	qcmn	100
+撬门	qcmni	100
 敲门	qcmno	100
 巧媚	qcmw	100
 桥南	qcnf	100
@@ -85437,6 +85455,7 @@ columns:
 琼州	qyfd	100
 趋炎附势	qyfe	100
 牵一发而动全身	qyfev	100
+注音符号	qyfh	100
 权宜之计	qyfj	100
 秦越肥瘠	qyfjv	100
 琼脂	qyfk	100
@@ -103154,6 +103173,7 @@ columns:
 无药可救	wykj	100
 冲扩	wykl	100
 冲垮	wykq	100
+充卡	wyks	100
 冲孔	wyky	100
 无药可医	wykyv	100
 重考	wykz	100
@@ -112294,6 +112314,7 @@ columns:
 奥旨	xzfk	100
 熬制	xzfkv	100
 爱憎分明	xzfm	100
+凹分	xzfn	100
 澳方	xzfp	100
 凹缝	xzfr	100
 奥中	xzfy	100
@@ -113035,6 +113056,7 @@ columns:
 银子	ybzki	100
 银座	ybzl	100
 也不怎么	ybzm	100
+一棒子打死	ybzs	100
 淫贼	ybzw	100
 一不做，二不休	ybzx	100
 有鼻子有眼	ybzy	100
@@ -113663,6 +113685,7 @@ columns:
 一段日子	ydrzv	100
 胰岛素	yds	100
 又随	ydsb	100
+幽邃	ydsbi	100
 亚的斯亚贝巴	ydsbv	100
 有色	ydse	100
 缘定三生	ydsea	100
@@ -122516,6 +122539,7 @@ columns:
 灾厄	zhxeo	100
 在案	zhxf	100
 再行	zhxg	100
+灾星	zhxgo	100
 在爱	zhxh	100
 在学	zhxhv	100
 再而	zhxj	100
