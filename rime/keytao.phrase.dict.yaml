@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: keytao.phrase
-version: "2026.12.13"
+version: "2026.12.16"
 sort: by_weight
 columns:
   - text
@@ -8949,6 +8949,7 @@ columns:
 苍劲	cpjgi	100
 仓储	cpjj	100
 藏奸	cpjm	100
+仓检	cpjmi	100
 藏酒	cpjq	100
 沧江	cpjx	100
 舱口	cpkd	100
@@ -26686,6 +26687,7 @@ columns:
 这个原因	fgyyo	100
 这个样子	fgyz	100
 中国在	fgz	100
+发工资	fgza	100
 找工作	fgzi	100
 放歌纵酒	fgzj	100
 这个字	fgzo	100
@@ -27077,6 +27079,7 @@ columns:
 福祉	fjfko	100
 腐殖	fjfkov	100
 负值	fjfku	100
+复职	fjfkuv	100
 副职	fjfkv	100
 麸质	fjfkvu	100
 附着	fjfl	100
@@ -34953,6 +34956,7 @@ columns:
 各个层面	ggcm	100
 公共厕所	ggcs	100
 怪怪的	ggd	100
+怪堆	ggdb	100
 归根到底	ggdd	100
 孤孤单单	ggdda	100
 怪诞	ggdf	100
@@ -52202,6 +52206,7 @@ columns:
 简史	jmeku	100
 箭矢	jmekuu	100
 检视	jmekv	100
+碱式	jmekvv	100
 健硕	jmel	100
 健身	jmen	100
 艰深	jmena	100
@@ -52641,10 +52646,10 @@ columns:
 瞠目而视	jmxe	100
 减按	jmxf	100
 建安	jmxfa	100
-饯行	jmxg	100
+践行	jmxg	100
 紧密相关	jmxgi	100
-践行	jmxgo	100
-减刑	jmxgov	100
+减刑	jmxgo	100
+饯行	jmxgu	100
 碱性	jmxgv	100
 见血	jmxh	100
 兼爱	jmxho	100
@@ -55734,8 +55739,9 @@ columns:
 讲着	jxfeo	100
 见血封喉	jxfh	100
 降幅	jxfj	100
-降至	jxfk	100
-降智	jxfka	100
+降职	jxfk	100
+降至	jxfka	100
+降智	jxfkau	100
 僵直	jxfki	100
 将至	jxfko	100
 酱汁	jxfkoa	100
@@ -58575,6 +58581,7 @@ columns:
 开疆拓土	kjtt	100
 苦痛	kjty	100
 裤筒	kjtyo	100
+抗锯齿	kjw	100
 酷车	kjwe	100
 苦完	kjwf	100
 苦无	kjwj	100
@@ -59110,6 +59117,7 @@ columns:
 抗力	kplki	100
 抗联	kplm	100
 闶阆	kplp	100
+抗冷	kplr	100
 抗拉	kpls	100
 开辟了	kplv	100
 抗粮	kplx	100
@@ -76276,6 +76284,7 @@ columns:
 排除在外	pjzw	100
 派克笔	pkb	100
 批办	pkbf	100
+皮瓣	pkbfa	100
 疲病	pkbg	100
 批捕	pkbj	100
 疲敝	pkbk	100
@@ -78576,6 +78585,7 @@ columns:
 青岛市	qde	100
 注定是	qdea	100
 且受	qded	100
+钱多事少	qdee	100
 真的是个	qdeg	100
 真的是一个	qdegu	100
 全都是	qdei	100
@@ -78852,6 +78862,7 @@ columns:
 其实是	qee	100
 着水	qeeb	100
 这首	qeed	100
+钱少事多	qeedi	100
 折射	qeee	100
 折扇	qeef	100
 这山	qeefo	100
@@ -82375,6 +82386,7 @@ columns:
 清明上河图	qmet	100
 秋名山	qmeu	100
 前哨	qmez	100
+钱少	qmezi	100
 找麻烦	qmf	100
 前缀	qmfb	100
 前轴	qmfd	100
@@ -90849,6 +90861,7 @@ columns:
 算输	stejuv	100
 算是	stek	100
 算式	steku	100
+酸式	stekv	100
 酸爽	stem	100
 算上	step	100
 算啥	stes	100
@@ -91499,6 +91512,7 @@ columns:
 骚臭	szwd	100
 扫网	szwp	100
 扫尾	szww	100
+骚味	szwwa	100
 宋祖儿	szx	100
 扫兴	szxg	100
 扫雪	szxh	100
@@ -94662,7 +94676,8 @@ columns:
 拓展	tlqf	100
 脱离群众	tlqfu	100
 脱战	tlqfui	100
-托情	tlqg	100
+脱氢	tlqg	100
+托情	tlqgi	100
 拖债	tlqh	100
 拖住	tlqj	100
 拓竹	tlqji	100
@@ -96358,9 +96373,12 @@ columns:
 统招	tyfz	100
 同一个	tyg	100
 同归	tygb	100
+通规	tygba	100
+通用规范汉字表	tygbau	100
 统购	tygd	100
 同感	tygf	100
 通感	tygfa	100
+通用规范汉字笔顺规范	tygfau	100
 同一个地方	tygfi	100
 痛感	tygfo	100
 太阳公公	tygg	100
@@ -101471,6 +101489,7 @@ columns:
 茶经	wsjg	100
 察觉	wsjh	100
 挖掘	wsjhi	100
+伪随机	wsji	100
 查出	wsjj	100
 挖出	wsjji	100
 查处	wsjjv	100
@@ -105901,9 +105920,8 @@ columns:
 按表	xfbc	100
 案板	xfbf	100
 按兵	xfbg	100
-按不	xfbj	100
-暗部	xfbjo	100
-安瓿	xfbjoo	100
+暗部	xfbj	100
+安瓿	xfbjo	100
 暗拨	xfbl	100
 安泊	xfblo	100
 岸边	xfbm	100
@@ -115606,6 +115624,7 @@ columns:
 映像	ygxxoi	100
 迎向	ygxxu	100
 英雄	ygxy	100
+硬凹	ygxz	100
 一个月	ygy	100
 影音	ygyb	100
 英音	ygybi	100
@@ -125013,6 +125032,7 @@ columns:
 遭骂	zzms	100
 早梅	zzmw	100
 自作孽	zzn	100
+早鸟	zznc	100
 造孽	zznd	100
 遭难	zznf	100
 枣泥	zznk	100
