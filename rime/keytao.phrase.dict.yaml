@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: keytao.phrase
-version: "2026.12.16"
+version: "2026.12.20"
 sort: by_weight
 columns:
   - text
@@ -4015,7 +4015,8 @@ columns:
 博龙	blly	100
 伯劳	bllz	100
 菠萝蜜	blm	100
-波罗蜜	blma	100
+贝雷帽	blma	100
+波罗蜜	blmai	100
 拨慢	blmf	100
 薄命	blmg	100
 搏命	blmgi	100
@@ -8487,6 +8488,7 @@ columns:
 刺目	ckmjv	100
 次幂	ckmk	100
 次面	ckmm	100
+词面	ckmmo	100
 词码	ckms	100
 雌马	ckmsi	100
 刺梅	ckmw	100
@@ -9407,7 +9409,8 @@ columns:
 村俗	cwsj	100
 此问题	cwt	100
 村头	cwtd	100
-寸铁	cwtdv	100
+寸头	cwtdv	100
+寸铁	cwtdvi	100
 寸滩	cwtf	100
 寸土	cwtj	100
 村田	cwtm	100
@@ -9582,6 +9585,7 @@ columns:
 匆忙	cymp	100
 从没	cymw	100
 葱茂	cymz	100
+从哪	cyn	100
 从南	cynf	100
 从你	cynk	100
 从那	cyns	100
@@ -15608,7 +15612,8 @@ columns:
 大谈	dstfv	100
 大厅	dstg	100
 打听	dstgi	100
-搭台	dsth	100
+打胎	dsth	100
+搭台	dsthi	100
 大图	dstj	100
 答题	dstk	100
 大体	dstkv	100
@@ -20933,6 +20938,7 @@ columns:
 是怕	ekps	100
 失陪	ekpw	100
 适配	ekpwu	100
+失配	ekpwuv	100
 时区	ekq	100
 刷卡器	ekqa	100
 侍寝	ekqb	100
@@ -22501,6 +22507,7 @@ columns:
 上镜	epjg	100
 上京	epjgi	100
 晌觉	epjh	100
+售票机	epji	100
 上除	epjj	100
 伤处	epjji	100
 商品经济	epjjo	100
@@ -24625,6 +24632,7 @@ columns:
 稍候	ezhdu	100
 少喝	ezhe	100
 烧坏	ezhg	100
+少子化	ezhi	100
 烧糊	ezhj	100
 烧火	ezhl	100
 烧荒	ezhm	100
@@ -30895,7 +30903,8 @@ columns:
 法轮	fslwa	100
 乏累	fslwu	100
 发亮	fslx	100
-发凉	fslxa	100
+发量	fslxa	100
+发凉	fslxao	100
 副司令员	fsly	100
 法老	fslz	100
 扎牢	fslzi	100
@@ -31037,6 +31046,7 @@ columns:
 发完	fswf	100
 法外	fswh	100
 法务	fswj	100
+发物	fswja	100
 发痴	fswk	100
 发我	fswl	100
 罚我	fswli	100
@@ -32801,6 +32811,7 @@ columns:
 中庭	fytgi	100
 中台	fyth	100
 中央台	fyti	100
+卓易通	fytio	100
 菲亚特	fytiv	100
 中途	fytj	100
 中土	fytji	100
@@ -39917,6 +39928,7 @@ columns:
 会卡	hbks	100
 灰卡	hbksv	100
 汇款	hbkt	100
+回款	hbkti	100
 还包括	hbkv	100
 会困	hbkw	100
 会空	hbky	100
@@ -40101,6 +40113,7 @@ columns:
 回望	hbwp	100
 会差	hbws	100
 会挖	hbwsi	100
+回查	hbwsiv	100
 回传	hbwt	100
 回味	hbww	100
 蛔虫	hbwy	100
@@ -42143,6 +42156,7 @@ columns:
 湖中	hjfy	100
 护照	hjfz	100
 湖沼	hjfza	100
+护罩	hjfzi	100
 横加指责	hjfzv	100
 很成功	hjg	100
 好几个	hjga	100
@@ -42337,6 +42351,7 @@ columns:
 护墙	hjqx	100
 护照	hjqz	100
 湖沼	hjqza	100
+护罩	hjqzi	100
 好几日	hjr	100
 忽然	hjrf	100
 户入	hjrj	100
@@ -43700,6 +43715,7 @@ columns:
 花束	hqej	100
 滑鼠	hqeja	100
 话术	hqejo	100
+桦树	hqejv	100
 化石	hqek	100
 滑石	hqeka	100
 花市	hqeki	100
@@ -44419,6 +44435,7 @@ columns:
 缓动	htdy	100
 环岛	htdz	100
 换到	htdzi	100
+环道	htdzv	100
 火头上	hte	100
 换水	hteb	100
 换手	hted	100
@@ -55400,6 +55417,7 @@ columns:
 春雷	jwlw	100
 菌类	jwlwi	100
 纯亮	jwlx	100
+纯良	jwlxa	100
 醇醪	jwlz	100
 就我们	jwm	100
 军民	jwmb	100
@@ -62562,6 +62580,7 @@ columns:
 老处女	ljn	100
 鲁南	ljnf	100
 路南	ljnfo	100
+路怒	ljnj	100
 鲁尼	ljnk	100
 理解能力	ljnl	100
 鲁能	ljnr	100
@@ -68960,6 +68979,7 @@ columns:
 磨合	mlhe	100
 墨盒	mlhei	100
 摩诃	mlheo	100
+靺鞨	mlhev	100
 墨海	mlhh	100
 命令行	mlhi	100
 模糊	mlhj	100
@@ -84844,6 +84864,7 @@ columns:
 悄无声息	qwex	100
 期望值	qwf	100
 战五渣	qwfi	100
+占位符	qwfii	100
 前车之鉴	qwfj	100
 裙装	qwfm	100
 全屋智能	qwfn	100
@@ -93112,6 +93133,7 @@ columns:
 躺着也中枪	tfyq	100
 弹压	tfys	100
 天方夜谭	tfyt	100
+探员	tfyti	100
 太重要	tfyv	100
 土肥圆	tfyvu	100
 逃之夭夭	tfyy	100
@@ -93625,6 +93647,7 @@ columns:
 太酷	thkjv	100
 太狂	thkm	100
 抬裉	thkn	100
+跳火坑	thko	100
 泰康	thkp	100
 太坑	thkr	100
 太卡	thks	100
@@ -94088,6 +94111,7 @@ columns:
 太极拳	tjq	100
 涂着	tjqe	100
 吐着	tjqeo	100
+推进器	tjqi	100
 土著	tjqj	100
 屠猪	tjqja	100
 突起	tjqk	100
@@ -98586,7 +98610,8 @@ columns:
 外贸	whmz	100
 外貌	whmzu	100
 我和你	whn	100
-茶花女	whni	100
+茶话弄	whni	100
+茶花女	whnii	100
 崴泥	whnk	100
 我和你们	whnm	100
 歪扭	whnq	100
@@ -111209,6 +111234,7 @@ columns:
 凶相毕露	xxblu	100
 血腥暴力	xxbluu	100
 想变	xxbm	100
+镶边	xxbmi	100
 相变	xxbmv	100
 向本	xxbn	100
 学习班	xxbo	100
@@ -114395,6 +114421,7 @@ columns:
 也是为了	yewla	100
 也是我们	yewm	100
 叶问	yewn	100
+应声虫	yewo	100
 野望	yewp	100
 与世无争	yewq	100
 云山雾罩	yewqv	100
@@ -115768,6 +115795,7 @@ columns:
 乐声	yheru	100
 乐沙	yhes	100
 印花税	yheu	100
+樱花树	yhev	100
 越少	yhez	100
 与会者	yhf	100
 又或者	yhfa	100
@@ -117021,6 +117049,7 @@ columns:
 衣袍	ykpzo	100
 一口气	ykq	100
 一擒	ykqb	100
+义亲	ykqbo	100
 一桥	ykqc	100
 一切	ykqd	100
 译者	ykqe	100
@@ -120436,6 +120465,7 @@ columns:
 拥护	yyhji	100
 用活	yyhl	100
 依样画葫芦	yyhli	100
+音乐盒	yyho	100
 永恒	yyhr	100
 一氧化碳	yyht	100
 亚运会	yyhv	100
