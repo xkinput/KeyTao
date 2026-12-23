@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: keytao.phrase
-version: "2026.12.20"
+version: "2026.12.23"
 sort: by_weight
 columns:
   - text
@@ -17935,6 +17935,7 @@ columns:
 手饰	edekiu	100
 首饰	edeko	100
 守时	edekoo	100
+受事	edeku	100
 瘦身	eden	100
 受审	edenu	100
 说的是	edeo	100
@@ -20315,6 +20316,7 @@ columns:
 世界遗产	ejyj	100
 时间一长	ejyjo	100
 鼠疫	ejyk	100
+书亦	ejyka	100
 手疾眼快	ejyki	100
 数以	ejyko	100
 数亿	ejykoi	100
@@ -24437,6 +24439,7 @@ columns:
 摄影家	eyjioo	100
 上页键	eyjiv	100
 是一件	eyjo	100
+失业金	eyju	100
 实验课	eyk	100
 失业率	eyl	100
 双一流	eyla	100
@@ -27063,6 +27066,7 @@ columns:
 附加值	fjfaa	100
 附加费	fjfaaa	100
 防尘罩	fjfai	100
+终产者	fjfao	100
 附赘	fjfb	100
 知己知彼	fjfbu	100
 福州	fjfd	100
@@ -30636,6 +30640,7 @@ columns:
 发币	fsbkau	100
 发变	fsbm	100
 发榜	fsbp	100
+炸绷	fsbr	100
 眨巴	fsbs	100
 发吧	fsbsa	100
 闸坝	fsbso	100
@@ -33561,6 +33566,7 @@ columns:
 广播剧	gbjo	100
 归咎	gbjq	100
 规程	gbjr	100
+鬼秤	gbjru	100
 归家	gbjs	100
 根本就	gbjv	100
 桂军	gbjw	100
@@ -54683,6 +54689,7 @@ columns:
 家里	jslk	100
 加力	jslka	100
 佳丽	jslki	100
+伽罗	jsll	100
 价廉	jslm	100
 甲流	jslq	100
 加辣	jsls	100
@@ -74489,6 +74496,7 @@ columns:
 闹笑话	nxh	100
 那些话	nxha	100
 女性化	nxhao	100
+颞下颌关节	nxhj	100
 酿祸	nxhl	100
 宁夏回族自治区	nxhq	100
 娘化	nxhqa	100
@@ -76540,6 +76548,7 @@ columns:
 破布	plbj	100
 颇不	plbja	100
 破壁	plbk	100
+破绷	plbr	100
 普利策	plc	100
 叵测	plce	100
 破残	plcf	100
@@ -83524,7 +83533,8 @@ columns:
 求的	qqdevu	100
 球胆	qqdf	100
 沾亲带故	qqdg	100
-球袋	qqdh	100
+求带	qqdh	100
+球袋	qqdhv	100
 浅斟低唱	qqdj	100
 秋地	qqdk	100
 求多	qqdl	100
@@ -87636,6 +87646,7 @@ columns:
 忍让	rnrp	100
 任随	rnsb	100
 人散	rnsf	100
+如你所见	rnsj	100
 人死	rnsk	100
 人所	rnsl	100
 壬酸	rnst	100
@@ -121692,6 +121703,7 @@ columns:
 走道	zddzv	100
 走读生	zde	100
 走水	zdeb	100
+走税	zdebv	100
 走兽	zded	100
 邹山	zdef	100
 做点事	zdei	100
@@ -121836,6 +121848,7 @@ columns:
 走啊	zdxsv	100
 走悬	zdxt	100
 走向	zdxx	100
+自顶向下	zdxxu	100
 奏响	zdxxv	100
 自定义	zdy	100
 走音	zdyb	100
