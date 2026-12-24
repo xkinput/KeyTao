@@ -1,4 +1,4 @@
-<h1 align="center">星空键道6</h1>
+<h1 align="center">KeyTao 星空键道6</h1>
 
 > 作者：**吅吅大山** | [键道官网][904] | [在线试用][930] | [键道6查码工具][917] | [键道文档][900]
 
@@ -41,12 +41,8 @@
 
     ```
     填写一条下载链接即可
-    - 默认 Gitee：https://keytao.vercel.app/api/install/ios-latest
     - 默认 Gitee：https://keytao.rea.ink/api/install/ios-latest
-    - 指定 GitHub：https://keytao.vercel.app/api/install/ios-latest?source=github
     - 指定 GitHub：https://keytao.rea.ink/api/install/ios-latest?source=github
-
-    *国内建议优先使用* keytao.rea.ink 域名的链接
     ```
 
     下载后切换目录到键道即可自动部署
@@ -171,11 +167,11 @@ sudo apt install librime-bin librime-data lua5.4
 [218]: https://getquicker.net/Sharedaction?code=05ec6884-ae9f-44ed-5f89-08d9b92d74db
 [219]: https://telegra.ph/iRime-%E5%A6%82%E4%BD%95%E5%AF%BC%E5%85%A5%E8%BE%93%E5%85%A5%E6%96%B9%E6%A1%88---%E4%BB%A5%E9%94%AE%E9%81%93%E4%B8%BA%E4%BE%8B-12-25
 [221]: https://ispoto.github.io/KeySoul/
-[900]: https://keytao-docs.vercel.app
+[900]: https://keytao-docs.rea.ink
 [903]: https://qm.qq.com/q/PU65aZoNOg
-[904]: https://keytao.vercel.app
+[904]: https://keytao.rea.ink
 [913]: https://hanhngiox.net/install/ios.html
-[917]: https://keytao.vercel.app/phrases
+[917]: https://keytao.rea.ink/phrases
 [928]: https://qm.qq.com/q/uNFITZVL4A
 [929]: https://t.me/xkinput
-[930]: https://keytao.vercel.app/practice
+[930]: https://keytao.rea.ink/practice
