@@ -41,6 +41,7 @@ jobs:
         run: bash scripts/release.sh "${{ steps.version.outputs.VERSION }}"
 
       - name: Publish GitHub Release
+        id: github_release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERSION: ${{ steps.version.outputs.VERSION }}
@@ -113,3 +114,28 @@ jobs:
             exit 1
           fi
           echo "$UPLOAD_RESP"
+
+      - name: Trigger keytao-app CDN sync
+        if: ${{ !cancelled() && steps.github_release.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ secrets.KEYTAO_APP_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "${GH_TOKEN:-}" ]; then
+            echo "::warning::KEYTAO_APP_DISPATCH_TOKEN is not set; skipped CDN sync. Add a fine-grained token with Actions: write on xkinput/keytao-app as secret KEYTAO_APP_DISPATCH_TOKEN, or run sync-cdn.yml manually in xkinput/keytao-app."
+            exit 0
+          fi
+
+          OUT_FILE=$(mktemp)
+          trap 'rm -f "$OUT_FILE"' EXIT
+          if ! gh workflow run sync-cdn.yml \
+            --repo xkinput/keytao-app \
+            --ref main \
+            -f backfill_app_releases=false \
+            -f sync_models=false >"$OUT_FILE" 2>&1; then
+            cat "$OUT_FILE" >&2
+            ERR_MSG=$(tr '\r\n' ' ' < "$OUT_FILE" | sed -E 's/[[:space:]]+/ /g; s/^ //; s/ $//')
+            echo "::warning::Failed to trigger xkinput/keytao-app sync-cdn.yml (${ERR_MSG:-unknown error}). Verify secret KEYTAO_APP_DISPATCH_TOKEN (Actions: write on xkinput/keytao-app) or run sync-cdn.yml manually in xkinput/keytao-app."
+            exit 0
+          fi
+          cat "$OUT_FILE"
+          echo "Triggered xkinput/keytao-app sync-cdn.yml (backfill_app_releases=false, sync_models=false)."
