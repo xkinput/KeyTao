@@ -2,7 +2,7 @@
 # encoding: utf-8
 ---
 name: keytao.phrase
-version: "2026.12.27"
+version: "2026.12.30"
 sort: by_weight
 columns:
   - text
@@ -6052,6 +6052,7 @@ columns:
 博闻强记	bwqju	100
 不完全统计	bwqjv	100
 背起	bwqk	100
+贝奇	bwqka	100
 背弃	bwqki	100
 悲戚	bwqkiv	100
 备齐	bwqku	100
@@ -9868,6 +9869,7 @@ columns:
 草贼	czzw	100
 操纵	czzy	100
 都不必	dbb	100
+蛋白棒	dbba	100
 对标	dbbc	100
 对表	dbbca	100
 队标	dbbcav	100
@@ -10817,6 +10819,7 @@ columns:
 达到目的	ddmd	100
 电动马达	ddmdi	100
 兜鍪	ddmdu	100
+叠满	ddmf	100
 都买	ddmh	100
 都目	ddmj	100
 豆面	ddmm	100
@@ -10944,6 +10947,7 @@ columns:
 都吐	ddtju	100
 都替	ddtk	100
 逗他	ddts	100
+大冬天	ddtv	100
 道德体系	ddtx	100
 等等我	ddw	100
 地大物博	ddwb	100
@@ -12832,7 +12836,8 @@ columns:
 杜某	djmd	100
 都某	djmdu	100
 赌命	djmg	100
-读卖	djmh	100
+督脉	djmh	100
+读卖	djmho	100
 独木	djmj	100
 杜牧	djmjv	100
 毒米	djmk	100
@@ -20482,6 +20487,7 @@ columns:
 师道	ekdzio	100
 拾到	ekdziv	100
 事实	eke	100
+漱口水	ekea	100
 是谁	ekeb	100
 试水	ekebo	100
 嗜睡	ekeboi	100
@@ -22799,6 +22805,7 @@ columns:
 刷掉	eqdc	100
 耍逗	eqdd	100
 刷单	eqdf	100
+省着点	eqdi	100
 刷地	eqdk	100
 刷点	eqdm	100
 是真的吗	eqdmo	100
@@ -23430,6 +23437,7 @@ columns:
 盛赞	erzf	100
 生在	erzh	100
 胜在	erzhu	100
+生崽	erzhui	100
 食人族	erzi	100
 声阻	erzj	100
 绳子	erzk	100
@@ -23942,6 +23950,7 @@ columns:
 是我们	ewmo	100
 谁没	ewmw	100
 顺美	ewmwu	100
+顺毛	ewmz	100
 十五年	ewn	100
 顺逆	ewnk	100
 谁能	ewnr	100
@@ -36859,7 +36868,8 @@ columns:
 过年过节	gngjv	100
 根根	gngn	100
 孤男寡女	gngna	100
-根冠	gngt	100
+根管	gngt	100
+根冠	gngtv	100
 过年好	gnh	100
 根河	gnhe	100
 工农红军	gnhj	100
@@ -60539,6 +60549,7 @@ columns:
 鳞爪	lbfz	100
 老白干	lbg	100
 淋巴管	lbga	100
+临柜	lbgb	100
 林哥	lbge	100
 萝卜岗	lbgi	100
 邻国	lbgl	100
@@ -86329,6 +86340,7 @@ columns:
 柔性	rdxg	100
 柔细	rdxk	100
 肉馅	rdxm	100
+任督二脉	rdxmi	100
 肉香	rdxx	100
 热岛效应	rdxy	100
 热带鱼	rdy	100
@@ -87606,6 +87618,7 @@ columns:
 认命	rnmgo	100
 认明	rnmgoo	100
 人脉	rnmh	100
+任脉	rnmhi	100
 任免	rnmm	100
 人们	rnmn	100
 让你们	rnmo	100
@@ -90896,6 +90909,7 @@ columns:
 酸败	stbh	100
 酸鼻	stbk	100
 酸菜	stch	100
+酸醋	stcj	100
 算错	stcl	100
 算草	stcz	100
 司汤达	std	100
@@ -93198,6 +93212,7 @@ columns:
 听罢	tgbso	100
 泰国菜	tgc	100
 挺惨	tgcf	100
+天官赐福	tgcfv	100
 铤刺	tgck	100
 听错	tgcl	100
 听从	tgcy	100
@@ -94544,6 +94559,7 @@ columns:
 体院	tkyt	100
 题咏	tkyy	100
 提要	tkyz	100
+讨口子	tkz	100
 替罪	tkzb	100
 提走	tkzd	100
 替在	tkzh	100
@@ -95942,6 +95958,7 @@ columns:
 天天动听	ttdt	100
 妥妥的	ttdu	100
 天塌地陷	ttdx	100
+滔天大罪	ttdz	100
 听它说	tte	100
 头头是道	tted	100
 谈天说地	ttedo	100
